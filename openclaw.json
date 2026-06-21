@@ -1,0 +1,5 @@
+{
+  "name": "OpenClaw Hands",
+  "version": "1.0.0",
+  "plugins": ["@openclaw/slack"]
+}
